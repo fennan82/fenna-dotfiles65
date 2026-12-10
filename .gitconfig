@@ -1,0 +1,6 @@
+[user]
+	name = Fenna Nishimura
+	email = fennan82@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
